@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tema escuro (padrão) */
+:root {
+  --clr-bg: #0d0f14;
+  --clr-card: #13161e;
+  --clr-card-alt: #1c2030;
+  --clr-border: #252838;
+  --clr-green: #7effa0;
+  --clr-text: #e8eaf0;
+  --clr-muted: #6b7280;
+  color-scheme: dark;
+}
+
+/* Tema claro */
+.light {
+  --clr-bg: #f4f5f7;
+  --clr-card: #ffffff;
+  --clr-card-alt: #e8eaef;
+  --clr-border: #d1d5db;
+  --clr-green: #059669;
+  --clr-text: #111827;
+  --clr-muted: #6b7280;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  font-family: 'JetBrains Mono', monospace;
+  margin: 0;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--clr-border); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--clr-muted); }
+
+/* Estilos para o conteúdo das mensagens do assistente */
+.prose-msg p { margin: 0 0 0.5rem; }
+.prose-msg p:last-child { margin-bottom: 0; }
+.prose-msg code {
+  background: var(--clr-card-alt);
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+.prose-msg pre {
+  background: var(--clr-bg);
+  border: 1px solid var(--clr-border);
+  border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+}
+.prose-msg pre code {
+  background: none;
+  padding: 0;
+}
